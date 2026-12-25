@@ -1,0 +1,10 @@
+# roadlabel demo
+
+A page with real results, including clear mistakes, from a tool that labels Indian road photos by itself and asks a person when it is unsure.
+
+**Open the page: https://manasi-afr.github.io/roadlabel-demo/**
+
+- Photos and true labels: [Indian Driving Dataset (IDD), IIIT Hyderabad](https://idd.insaan.iiit.ac.in). For non-commercial use only. Please do not copy the photos from here. Get them from IDD.
+- Faces and number plates are hidden. If you see one that is not, please open an issue and it will be removed.
+- The tool labels recordings. It must never control a vehicle, and its labels are not proof that anything is safe.
+- A personal research project, not for sale, built with AI help.
