@@ -43,6 +43,20 @@ Other companies also make tools for marking photos, and theirs do much more. Min
 - **I have not shown that it saves time.** My first small test could not tell.
 - **It has not been tested on night photos, rain or tractors.**
 
+## Where this could go next
+
+**This part is a plan. I have not built or tested it.**
+
+Today the tool only knows roads. But the way it works is not only for roads: learn from some marked photos, mark new ones, say when it is not sure, and let a person check those.
+
+Many machines that move and work in the real world need marked photos too. With new photos and new training, the same method could be tried for:
+
+- robots in warehouses and factories
+- farm machines
+- drones
+
+For each one, people would first have to mark some photos by hand, and I would have to test it again from the start. Marked photos are also only one part of what such machines need to learn.
+
 ## Please note
 
 - This tool only marks photos. It must never be used to drive a vehicle, and it does not prove that anything is safe.
