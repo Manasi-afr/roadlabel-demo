@@ -15,6 +15,8 @@ h1,h2{line-height:1.1;letter-spacing:-.015em;margin:0 0 .5em;text-wrap:balance;f
 h1{font-size:clamp(29px,4.4vw,48px)}h2{font-size:clamp(25px,3.2vw,36px)}h3{font-size:18px;margin:0 0 10px}
 p{margin:0 0 1em;max-width:68ch}a{color:inherit}.soft{color:var(--soft);font-size:15px}
 .top{background:var(--sign);color:var(--on-sign);padding-top:clamp(20px,3vw,40px)}
+#try a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:var(--on-sign);color:#fff;font-weight:650;text-decoration:none}
+[hidden]{display:none!important}
 .stage{background:#17150c;color:#f7f4e8;border-radius:10px;overflow:hidden}
 .stage svg{display:block;width:100%;height:auto;aspect-ratio:16/9;touch-action:manipulation}
 .bar{display:flex;flex-wrap:wrap;gap:8px;padding:12px;align-items:center}
@@ -50,6 +52,7 @@ button:focus-visible,rect:focus-visible{outline:3px solid #4aa3ff;outline-offset
 <section class="band top">
   <h1>It labels Indian road photos by itself, and asks a person when it is unsure</h1>
   <p>These are real results, including clear mistakes. Tap any box to see what the tool said and what is really there.</p>
+  <p id="try"><a href="try/">Try it on your own road photo</a></p>
   <div class="stage">
     <div class="bar" id="groups"></div>
     <div class="view">
