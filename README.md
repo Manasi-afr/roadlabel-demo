@@ -29,7 +29,7 @@ The marked photos can then be used to teach other computers about Indian roads.
 |---|---|
 | The one I started from had no name for an autorickshaw. | It learned from about 29,000 photos of Indian roads, so it knows autorickshaws. |
 | It gives you its answers, and you have to work out which ones to trust. | It separates what it is sure of from what a person should check. |
-| It could safely be left alone with about **10 out of 100** things on the road. | It can be left alone with about **40 out of 100**. |
+| It could be left alone with about **10 out of 100** things on the road. | It can be left alone with about **40 out of 100**. |
 
 "Left alone" means that about 95 out of 100 of the answers it is sure of are right. I tested both in the same way, on about 6,000 photos that they did not learn from.
 
